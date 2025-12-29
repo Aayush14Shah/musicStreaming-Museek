@@ -31,7 +31,7 @@ const AdminNavbar = () => {
         {open && (
           <div className="absolute right-0 mt-2 w-48 bg-[#181818] border border-[#CD7F32]/20 rounded-lg shadow-xl z-20">
             <div className="flex flex-col py-1">
-              <button
+              {/* <button
                 onClick={() => {
                   setOpen(false);
                   navigate("/admin/profile");
@@ -40,7 +40,7 @@ const AdminNavbar = () => {
               >
                 <AccountCircleIcon fontSize="small" className="text-[#CD7F32]/70" />
                 Profile
-              </button>
+              </button> */}
 
               <button
                 onClick={() => {
