@@ -1,3 +1,4 @@
+import "dotenv/config";
 import express from "express";
 import User from "../models/Register_user.js";
 import nodemailer from "nodemailer";
@@ -16,8 +17,8 @@ try {
   transporter = nodemailer.createTransport({
     service: "gmail", // or your SMTP provider
     auth: {
-      user: "ankbizzcorp@gmail.com",
-      pass: "cmvdejnxwyaermvp"
+      user: process.env.EMAIL_USER,
+      pass: process.env.EMAIL_PASS
     }
   });
 } catch (err) {
